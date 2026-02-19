@@ -1,16 +1,12 @@
-# flutter_sau_health_calculator_app
+# Mobile Application with Flutter/Dart
 
-A new Flutter project.
+## แอปพลิเคชั่นคำนวณ BMI/BMR
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="300" alt="localhost_49692_(Samsung Galaxy S20 Ultra)" src="https://github.com/user-attachments/assets/793c7d4d-31d3-40e6-b152-6b680458bf1f" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img width="300" alt="localhost_49692_(Samsung Galaxy S20 Ultra) (1)" src="https://github.com/user-attachments/assets/4240a0c0-2e25-4ae0-80ed-3fb6988e7507" />
+<br/><br/>
+<img width="300" alt="localhost_49692_(Samsung Galaxy S20 Ultra) (2)" src="https://github.com/user-attachments/assets/1cd8d5b4-e629-42b8-a7bd-4bc607f82d00" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img width="300" alt="localhost_49692_(Samsung Galaxy S20 Ultra) (3)" src="https://github.com/user-attachments/assets/7a0a05de-76ef-4857-80de-41e08e65b59c" />
+<br/><br/>
